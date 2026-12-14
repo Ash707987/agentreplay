@@ -33,6 +33,10 @@ The reader also recognizes selected Codex event_msg and response_item function e
 
 The timeline displays recorded data only. Branching copies normalized events to a new file. It does not restore a working tree or re-execute recorded commands. The HTML contains the transcript in plaintext. Treat generated reports like source code and inspect them before sharing.
 
+## Install a release
+
+Download the executable for your operating system and architecture together with SHA256SUMS.txt from the same release. Compare the file digest with its entry before running. Linux and macOS users can run `shasum -a 256 FILE`, then `chmod +x FILE`. On Windows, use `Get-FileHash FILE -Algorithm SHA256` in PowerShell. Rename the verified executable to `agentreplay` (keep .exe on Windows) and put it on your PATH.
+
 ## Development
 
 Run `go test ./...` from the repository root. Open [docs/index.html](docs/index.html) locally for a visual quick start.
